@@ -1,0 +1,4 @@
+.config/
+sample_data/
+cache/
+.ipynb_checkpoints/
